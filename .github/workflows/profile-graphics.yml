@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "23 6 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/profile-graphics.yml"
+      - "scripts/generate-profile-cards.mjs"
 
 permissions:
   contents: write
