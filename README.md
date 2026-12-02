@@ -41,7 +41,7 @@ I'm a Full Stack Developer with 1+ year of professional experience building busi
 ## Tech Stack
 <div align="center">
   <h4>Frontend</h4>
-  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite" alt="React, TypeScript, JavaScript, HTML, CSS, Tailwind and Vite" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,vite" alt="React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind and Vite" />
   <h4>Backend & Databases</h4>
   <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb" alt="Node.js, Express, PostgreSQL and MongoDB" />
   <h4>Cloud, Tools & Integrations</h4>
