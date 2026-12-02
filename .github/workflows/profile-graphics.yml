@@ -7,9 +7,6 @@ on:
   push:
     branches:
       - main
-    paths:
-      - ".github/workflows/profile-graphics.yml"
-      - "scripts/generate-profile-cards.mjs"
 
 permissions:
   contents: write
@@ -28,13 +25,13 @@ jobs:
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
 
       - name: Generate contribution snake
-        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3 (SVG + GIF renderer)
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: harith2255
           outputs: |
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
-            dist/snake.gif?color_snake=orange&color_dots=%23bfd744,%2364a338,%2330903f,%231f6e2e,%230a4208
+            dist/snake.gif?color_snake=orange&color_dots=#bfd744,#64a338,#30903f,#1f6e2e,#0a4208
 
       - name: Fix generated asset ownership
         run: sudo chown -R "$(id -u):$(id -g)" dist
@@ -47,7 +44,7 @@ jobs:
           OUTPUT_DIR: dist
 
       - name: Publish generated SVG files to output branch
-        uses: crazy-max/ghaction-github-pages@1d6ee9b181a81033a16bd707a1401afa978daab4 # v5.0.0
+        uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
