@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/typewriter-intro.svg" alt="Harith K P — personalized animated terminal introduction" width="100%" />
+  <img src="./assets/typewriter-intro.svg?v=20261202-2" alt="Harith K P — personalized animated terminal introduction" width="100%" />
 </p>
 <p align="center">
   <a href="https://harithkp-portfolio.vercel.app/">Portfolio</a> ·
@@ -14,9 +14,9 @@
 ## Contribution Snake 🐍
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/harith2255/harith2255/output/snake.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/snake-dark.svg?v=20261202-2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/snake.svg?v=20261202-2" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/harith2255/harith2255/output/snake.svg?v=20261202-2" width="100%" />
   </picture>
 </div>
 
@@ -87,15 +87,15 @@ Some projects are client or proprietary work. Their source code, internal creden
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/stats-light.svg" />
-    <img src="https://raw.githubusercontent.com/harith2255/harith2255/output/stats-light.svg" alt="GitHub public repository overview" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/stats-dark.svg?v=20261202-2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/stats-light.svg?v=20261202-2" />
+    <img src="https://raw.githubusercontent.com/harith2255/harith2255/output/stats-light.svg?v=20261202-2" alt="GitHub public repository overview" width="100%" />
   </picture>
   <br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/languages-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/languages-light.svg" />
-    <img src="https://raw.githubusercontent.com/harith2255/harith2255/output/languages-light.svg" alt="Most used languages in owned public non-fork repositories" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/languages-dark.svg?v=20261202-2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/languages-light.svg?v=20261202-2" />
+    <img src="https://raw.githubusercontent.com/harith2255/harith2255/output/languages-light.svg?v=20261202-2" alt="Most used languages in owned public non-fork repositories" width="100%" />
   </picture>
 </div>
 
