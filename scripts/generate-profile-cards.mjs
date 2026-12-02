@@ -3,10 +3,12 @@ import { mkdir, writeFile } from 'node:fs/promises';
 const username = process.env.GITHUB_USERNAME || 'harith2255';
 const outputDir = process.env.OUTPUT_DIR || 'dist';
 const apiBase = 'https://api.github.com';
+const token = process.env.GITHUB_TOKEN;
 const headers = {
   Accept: 'application/vnd.github+json',
   'X-GitHub-Api-Version': '2022-11-28',
   'User-Agent': 'harith-github-profile-graphics',
+  ...(token ? { Authorization: `Bearer ${token}` } : {}),
 };
 
 async function githubGet(url) {
