@@ -11,14 +11,18 @@
     <img src="https://komarev.com/ghpvc/?username=harith2255&style=flat-square&color=0ea5e9&label=PROFILE+VIEWS" alt="Profile views" />
     <img src="https://img.shields.io/badge/Open%20to-Full%20Stack%20Opportunities-0ea5e9?style=flat-square" alt="Open to opportunities" />
   </p>
-</div>Contribution Snake 🐍
+</div>
+
+## Contribution Snake 🐍
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/snake.svg" />
     <img src="https://raw.githubusercontent.com/harith2255/harith2255/output/snake.svg" alt="Animated snake eating GitHub contribution squares" width="100%" />
   </picture>
-</div>About Me
+</div>
+
+## About Me
 I'm a Full Stack Developer with 1+ year of professional experience building business applications, enterprise workflows, and API-driven products. My work spans frontend development, backend engineering, database design, third-party integrations, and cloud deployment.
 - Building web applications with React, TypeScript, Node.js, and Express.js.
 - Developing REST APIs, authentication, role-based access control, and database-backed workflows.
@@ -39,7 +43,9 @@ Tech Stack
   <img src="https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white" alt="Shopify" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
   <img src="https://img.shields.io/badge/Railway-111111?style=flat-square&logo=railway&logoColor=white" alt="Railway" />
-</div>Professional Experience
+</div>
+
+## Professional Experience
 Design-Pods — Multi-Agent AI Developer
 November 2025 – Present
 - Develop and deliver client applications across ERP, HRMS, and e-commerce domains using React, TypeScript, Node.js, Express.js, and PostgreSQL.
@@ -79,15 +85,29 @@ A multi-agent platform designed to support and automate Shopify store operations
 Stack: React, JavaScript, Node.js, Express.js, Shopify APIs, OpenAI API, AWS.
 Some projects are client or proprietary work. Their source code, internal credentials, and confidential business details are not published in this profile.
 
-GitHub Activity
+## GitHub Activity
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=harith2255&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" height="165" alt="Harith's GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harith2255&layout=compact&hide_border=true&theme=transparent" height="165" alt="Most used public repository languages" />
-</div>Let's Connect
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/stats-light.svg" />
+    <img src="https://raw.githubusercontent.com/harith2255/harith2255/output/stats-light.svg" alt="GitHub public repository overview" width="100%" />
+  </picture>
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/languages-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/languages-light.svg" />
+    <img src="https://raw.githubusercontent.com/harith2255/harith2255/output/languages-light.svg" alt="Most used languages in owned public non-fork repositories" width="100%" />
+  </picture>
+</div>
+
+## Let's Connect
 <div align="center">
   <a href="https://linkedin.com/in/harith-kp"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://harithkp-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:harithpradeepan@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</div><div align="center">
+</div>
+
+<div align="center">
   <sub>Thanks for visiting my profile. I'm always learning, building, and improving.</sub>
 </div>
