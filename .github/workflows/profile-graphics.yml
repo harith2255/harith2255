@@ -36,6 +36,9 @@ jobs:
             dist/snake-dark.svg?palette=github-dark
             dist/snake.gif?color_snake=orange&color_dots=%23bfd744,%2364a338,%2330903f,%231f6e2e,%230a4208
 
+      - name: Fix generated asset ownership
+        run: sudo chown -R "$(id -u):$(id -g)" dist
+
       - name: Generate GitHub statistics and language cards
         run: node scripts/generate-profile-cards.mjs
         env:
