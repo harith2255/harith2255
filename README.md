@@ -30,7 +30,7 @@ I'm a Full Stack Developer with 1+ year of professional experience building busi
 - Experience integrating Razorpay, Shopify APIs, and OpenAI APIs.
 - Familiar with deploying application components and supporting releases on AWS.
 - Currently open to Full Stack Developer / MERN Stack Developer opportunities.
-Tech Stack
+## Tech Stack
 <div align="center">
   <h4>Frontend</h4>
   <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite" alt="React, TypeScript, JavaScript, HTML, CSS, Tailwind and Vite" />
@@ -53,7 +53,7 @@ November 2025 – Present
 - Contribute to a Shopify-integrated multi-agent AI platform, including inventory automation using Shopify APIs, webhooks, and merchant-defined reorder rules.
 - Integrate third-party services and AI APIs, and support application deployment and production handovers using AWS ECS Fargate, RDS, Amplify, and SES.
 - Collaborate with developers and designers, participate in code reviews, troubleshoot issues, and support releases.
-Featured Projects
+## Featured Projects
 1. Gold Lakshmi Finserv — Gold Loan Management & ERP
 A financial operations platform covering gold-loan processing and collateral management.
 - Developed workflows for customer KYC, gold valuation, loan processing, and collateral custody, including server-side LTV calculations and QR-based packet tracking.
