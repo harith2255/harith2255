@@ -1,38 +1,132 @@
-[![MasterHead](https://firebasestorage.googleapis.com/v0/b/flexi-coding.appspot.com/o/dempgi7-520f8d5f-63d4-4453-8822-dbc149ae27f8.gif?alt=media&token=91c0c7b2-93c3-4029-b011-1a8703c5730d)](https://harithkp-portfolio.vercel.app/)
-<h1 align="center">Hi 👋, I'm Harith K P</h1>
-<h3 align="center">A passionate FullStack Developer </h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+<div align="center">
+  <img src="./assets/profile-banner.svg" alt="Harith K P — Full Stack Developer" width="100%" />
+  <h1>Hi, I'm Harith K P 👋</h1>
+  <h3>Full Stack Developer · React · TypeScript · Node.js · PostgreSQL · AWS</h3>
+  <p>
+    <a href="https://harithkp-portfolio.vercel.app/">Portfolio</a> ·
+    <a href="https://linkedin.com/in/harith-kp">LinkedIn</a> ·
+    <a href="mailto:harithpradeepan@gmail.com">Email</a>
+  </p>
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=harith2255&style=flat-square&color=0ea5e9&label=PROFILE+VIEWS" alt="Profile views" />
+    <img src="https://img.shields.io/badge/Open%20to-Full%20Stack%20Opportunities-0ea5e9?style=flat-square" alt="Open to opportunities" />
+  </p>
+</div>
 
+---
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=harith2255&label=Profile%20views&color=0e75b6&style=flat" alt="harith" /> </p>
+## About Me
 
-<!-- <p align="left"> <a href="https://twitter.com/rishavchanda" target="blank"><img src="https://img.shields.io/twitter/follow/rishavchanda?logo=twitter&style=for-the-badge" alt="rishavchanda"  </p> -->
+I'm a **Full Stack Developer with 1+ year of professional experience** building business applications, enterprise workflows, and API-driven products. My work spans frontend development, backend engineering, database design, third-party integrations, and cloud deployment.
 
-- 🔭 I’m currently working on **Vexa Web App**
+- Building web applications with **React, TypeScript, Node.js, and Express.js**.
+- Developing REST APIs, authentication, role-based access control, and database-backed workflows.
+- Working with business domains including **finance, gold-loan operations, HR/payroll, e-commerce, and digital content**.
+- Experience integrating **Razorpay, Shopify APIs, and OpenAI APIs**.
+- Familiar with deploying application components and supporting releases on **AWS**.
+- **Currently open to Full Stack Developer / MERN Stack Developer opportunities.**
 
-- 🌱 I’m currently learning **DevOps**
+## Tech Stack
 
-- 💬 Ask me about **MERN**
+<div align="center">
+  <h4>Frontend</h4>
+  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite" alt="React, TypeScript, JavaScript, HTML, CSS, Tailwind and Vite" />
+  <h4>Backend & Databases</h4>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb" alt="Node.js, Express, PostgreSQL and MongoDB" />
+  <h4>Cloud, Tools & Integrations</h4>
+  <img src="https://skillicons.dev/icons?i=aws,git,github,postman" alt="AWS, Git, GitHub and Postman" />
+  <br />
+  <img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white" alt="Razorpay" />
+  <img src="https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white" alt="Shopify" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/Railway-111111?style=flat-square&logo=railway&logoColor=white" alt="Railway" />
+</div>
 
-- 📫 How to reach me **harithpradeepan@gmail.com**
+## Professional Experience
 
-- ⚡ Fun fact **I am Funny**
+**Design-Pods — Multi-Agent AI Developer**  
+*November 2025 – Present*
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<!-- <a href="https://twitter.com/rishavchanda" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="rishavchanda" height="30" width="40" /></a> -->
-<a href="https://linkedin.com/in/harith-kp" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rishav-chanda-b89a791b3" height="30" width="40" /></a>
-<a href="https://instagram.com/__hxrithh__" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="rishav_chanda" height="30" width="40" /></a>
-<!-- <a href="https://www.youtube.com/c/rishav chanda" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="rishav chanda" height="30" width="40" /></a>
-</p> -->
+- Develop and deliver client applications across ERP, HRMS, and e-commerce domains using React, TypeScript, Node.js, Express.js, and PostgreSQL.
+- Design REST APIs, implement JWT authentication and RBAC, and work on database schemas and queries for finance and HR workflows.
+- Contribute to a Shopify-integrated multi-agent AI platform, including inventory automation using Shopify APIs, webhooks, and merchant-defined reorder rules.
+- Integrate third-party services and AI APIs, and support application deployment and production handovers using AWS ECS Fargate, RDS, Amplify, and SES.
+- Collaborate with developers and designers, participate in code reviews, troubleshoot issues, and support releases.
 
-<h3 align="left">Languages and Tools:</h3>
- <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a>  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>  <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>  <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a>  </p>
+## Featured Projects
 
-[![Harith's GitHub activity graph](https://activity-graph.herokuapp.com/graph?username=harith2255&&theme=xcode)](https://github.com/harith2255)
+### 1. Gold Lakshmi Finserv — Gold Loan Management & ERP
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rishavchanda&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="harith" /></p>
+A financial operations platform covering gold-loan processing and collateral management.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rishavchanda&show_icons=true&locale=en&theme=tokyonight" alt="harith" /></p>
+- Developed workflows for customer KYC, gold valuation, loan processing, and collateral custody, including server-side LTV calculations and QR-based packet tracking.
+- Implemented double-entry General Ledger workflows with debit-credit validation, idempotent posting, accounting-period controls, and journal reversals.
+- Built RBAC and maker-checker approvals, plus loan disbursement and collateral-release workflows with treasury-source tracking and packet-level payment validation.
+- Migrated the legacy **SQL Server database to PostgreSQL**, adapting schemas and queries while preserving historical loan data.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=harith2255&" alt="harith2255" /></p>
+**Stack:** React, TypeScript, Node.js, Express.js, Sequelize, PostgreSQL, JWT.
+
+### 2. FarmInk Forum — Educational Digital Marketplace
+
+A marketplace for e-books, mock tests, and educational study materials.
+
+- Independently developed the frontend and backend for a full-stack content marketplace.
+- Integrated Razorpay with server-side order creation, HMAC-SHA256 signature verification, webhook handling, and purchase-access management.
+- Implemented JWT authentication and OTP email verification.
+- Built a PDF.js reader with highlighting, reading-progress tracking, and copy-deterrence controls.
+- Migrated the backend from Supabase to Railway-hosted PostgreSQL using a query-builder compatibility layer.
+
+**Stack:** React, TypeScript, Vite, Node.js, Express.js, PostgreSQL, Razorpay, PDF.js.
+
+### 3. PeopleFlow — Enterprise HR & Payroll System
+
+An HR and payroll application with employee, approval, and finance workflows. **The project is in active development.**
+
+- Developed payroll workflows supporting Kuwait-related requirements, including salary proration, overtime, PIFSS contributions, End-of-Service Benefits, and leave encashment.
+- Designed multi-step approval workflows with role-based approver resolution and self-approval prevention.
+- Implemented scoped RBAC, JWT authentication, TOTP-based MFA, and OIDC/SSO.
+- Worked on General Ledger journal generation and WPS/SIF payroll bank-transfer file generation.
+
+**Stack:** React, TypeScript, Node.js, Express.js, PostgreSQL, JWT, TOTP, OIDC/SSO.
+
+### 4. AI-Powered Shopify Automation Platform
+
+A multi-agent platform designed to support and automate Shopify store operations. Client-specific implementation details and source code are not published here.
+
+- Contributed to a platform comprising five specialized agents for Shopify store workflows.
+- Developed inventory-agent functionality using Shopify APIs and webhooks.
+- Implemented sales-velocity-based reorder calculations using merchant-defined thresholds, along with SKU-level limits and auditability controls.
+- Contributed to Shopify app integration, merchant onboarding, AWS deployment, production release, and handover.
+
+**Stack:** React, JavaScript, Node.js, Express.js, Shopify APIs, OpenAI API, AWS.
+
+> Some projects are client or proprietary work. Their source code, internal credentials, and confidential business details are not published in this profile.
+
+## GitHub Activity
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=harith2255&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" height="165" alt="Harith's GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harith2255&layout=compact&hide_border=true&theme=transparent" height="165" alt="Most used public repository languages" />
+</div>
+
+## Contribution Snake 🐍
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/snake.svg" />
+    <img src="https://raw.githubusercontent.com/harith2255/harith2255/output/snake.svg" alt="Animated snake eating GitHub contribution squares" width="100%" />
+  </picture>
+</div>
+
+## Let's Connect
+
+<div align="center">
+  <a href="https://linkedin.com/in/harith-kp"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://harithkp-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:harithpradeepan@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</div>
+
+<div align="center">
+  <sub>Thanks for visiting my profile. I'm always learning, building, and improving.</sub>
+</div>
