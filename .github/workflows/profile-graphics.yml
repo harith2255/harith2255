@@ -24,27 +24,7 @@ jobs:
       - name: Check out profile repository
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
 
-      - name: Generate contribution snake SVGs (original template)
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: harith2255
-          outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
-
-      # The template combines SVG-only with a GIF output, but that action
-      # does not bundle the canvas module required for GIF rendering.
-      - name: Generate original orange contribution snake GIF
-        uses: Platane/snk@v3
-        with:
-          github_user_name: harith2255
-          outputs: |
-            dist/snake.gif?color_snake=orange&color_dots=#bfd744,#64a338,#30903f,#1f6e2e,#0a4208
-
-      - name: Fix generated asset ownership
-        run: sudo chown -R "$(id -u):$(id -g)" dist
-
-      - name: Generate GitHub statistics and language cards
+      - name: Generate GitHub profile cards and Snake Eat Graph SVGs
         run: node scripts/generate-profile-cards.mjs
         env:
           GITHUB_USERNAME: harith2255
