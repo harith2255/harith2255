@@ -1,17 +1,15 @@
-<div align="center">
-  <img src="./assets/profile-banner.svg" alt="Harith K P — Full Stack Developer" width="100%" />
-  <h1>Hi, I'm Harith K P 👋</h1>
-  <h3>Full Stack Developer · React · TypeScript · Node.js · PostgreSQL · AWS</h3>
-  <p>
-    <a href="https://harithkp-portfolio.vercel.app/">Portfolio</a> ·
-    <a href="https://linkedin.com/in/harith-kp">LinkedIn</a> ·
-    <a href="mailto:harithpradeepan@gmail.com">Email</a>
-  </p>
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=harith2255&style=flat-square&color=0ea5e9&label=PROFILE+VIEWS" alt="Profile views" />
-    <img src="https://img.shields.io/badge/Open%20to-Full%20Stack%20Opportunities-0ea5e9?style=flat-square" alt="Open to opportunities" />
-  </p>
-</div>
+<p align="center">
+  <img src="./assets/typewriter-intro.svg" alt="Harith K P — personalized animated terminal introduction" width="100%" />
+</p>
+<p align="center">
+  <a href="https://harithkp-portfolio.vercel.app/">Portfolio</a> ·
+  <a href="https://linkedin.com/in/harith-kp">LinkedIn</a> ·
+  <a href="mailto:harithpradeepan@gmail.com">Email</a>
+</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=harith2255&style=flat-square&color=0ea5e9&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Open%20to-Full%20Stack%20Opportunities-0ea5e9?style=flat-square" alt="Open to opportunities" />
+</p>
 
 ## Contribution Snake 🐍
 <div align="center">
