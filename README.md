@@ -16,14 +16,14 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/snake-eat-graph-dark.svg?v=20261202-5"
+      srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/snake-eat-graph-dark.svg?v=20261202-6"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/snake-eat-graph-light.svg?v=20261202-5"
+      srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/snake-eat-graph-light.svg?v=20261202-6"
     />
     <img
-      src="https://raw.githubusercontent.com/harith2255/harith2255/output/snake-eat-graph-dark.svg?v=20261202-5"
+      src="https://raw.githubusercontent.com/harith2255/harith2255/output/snake-eat-graph-dark.svg?v=20261202-6"
       alt="Snake Eat Graph — animated contribution snake eating Harith's GitHub contribution graph"
       width="100%"
     />
