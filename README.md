@@ -16,7 +16,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/snake.svg" />
-    <img src="https://raw.githubusercontent.com/harith2255/harith2255/output/snake.svg" alt="Animated snake eating GitHub contribution squares" width="100%" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/harith2255/harith2255/output/snake.svg" width="100%" />
   </picture>
 </div>
 
