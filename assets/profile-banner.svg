@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Harith K P — Full Stack Developer</title>
+  <desc id="desc">Abstract dark navy banner with cyan and blue gradient shapes and full-stack developer title.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071426"/>
+      <stop offset="0.55" stop-color="#0b1d35"/>
+      <stop offset="1" stop-color="#102c4b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="45%" r="60%">
+      <stop offset="0" stop-color="#0ea5e9" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8ab9df" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#glow)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#grid)"/>
+  <circle cx="1010" cy="150" r="142" fill="none" stroke="#38bdf8" stroke-opacity=".16" stroke-width="1.5"/>
+  <circle cx="1010" cy="150" r="108" fill="none" stroke="#38bdf8" stroke-opacity=".20" stroke-width="1.5" stroke-dasharray="5 9"/>
+  <circle cx="1010" cy="150" r="72" fill="#0b2946" stroke="url(#accent)" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M975 119h52l-15 17 15 17h-52l15-17z" fill="none" stroke="#67e8f9" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M987 174l-12 12m48-12 12 12" fill="none" stroke="#60a5fa" stroke-width="3" stroke-linecap="round"/>
+  <rect x="72" y="62" width="54" height="4" rx="2" fill="url(#accent)"/>
+  <text x="72" y="125" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="-.8">HARITH K P</text>
+  <text x="74" y="169" fill="#b9d5ec" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="500">FULL STACK DEVELOPER</text>
+  <text x="74" y="211" fill="#7dd3fc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="1.2">REACT  /  TYPESCRIPT  /  NODE.JS  /  POSTGRESQL  /  AWS</text>
+  <text x="74" y="255" fill="#8ba9c4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Building practical products and solving real-world engineering problems.</text>
+  <path d="M72 276h210" stroke="url(#accent)" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+</svg>
