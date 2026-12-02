@@ -13,11 +13,11 @@
 
 ## Contribution Snake 🐍
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/snake-dark.svg?v=20261202-2" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harith2255/harith2255/output/snake.svg?v=20261202-2" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/harith2255/harith2255/output/snake.svg?v=20261202-2" width="100%" />
-  </picture>
+  <img
+    src="https://raw.githubusercontent.com/harith2255/harith2255/output/snake.gif?v=20261202-3"
+    alt="Animated orange contribution snake eating the GitHub contribution graph"
+    width="100%"
+  />
 </div>
 
 ## About Me
