@@ -28,7 +28,7 @@ jobs:
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
 
       - name: Generate contribution snake
-        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3 (SVG + GIF renderer)
         with:
           github_user_name: harith2255
           outputs: |
