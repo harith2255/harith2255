@@ -1,0 +1,30 @@
+
+  <svg xmlns="http://www.w3.org/2000/svg" width="840" height="340" viewBox="0 0 840 340" role="img" aria-label="Most Used Languages">
+    <rect x="1" y="1" width="838" height="338" rx="20" fill="#081426" stroke="#203b58" stroke-width="2"/>
+    <rect x="1" y="1" width="838" height="338" rx="20" fill="#0d1d33" opacity=".28"/>
+    <rect x="34" y="30" width="5" height="34" rx="2.5" fill="#38bdf8"/>
+    <text x="56" y="49" fill="#eef6ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">Most Used Languages</text>
+    <text x="56" y="76" fill="#9bb2ca" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13">Based on GitHub-reported language bytes across owned public, non-fork repositories</text>
+  
+        <text x="56" y="128" fill="#eef6ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">JavaScript</text>
+        <rect x="190" y="115" width="540" height="12" rx="6" fill="#1b334d"/>
+        <rect x="190" y="115" width="340.77" height="12" rx="6" fill="#d4b830"/>
+        <text x="778" y="126" text-anchor="end" fill="#9bb2ca" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">63.1%</text>
+      
+        <text x="56" y="159" fill="#eef6ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">TypeScript</text>
+        <rect x="190" y="146" width="540" height="12" rx="6" fill="#1b334d"/>
+        <rect x="190" y="146" width="170.58" height="12" rx="6" fill="#3178c6"/>
+        <text x="778" y="157" text-anchor="end" fill="#9bb2ca" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">31.6%</text>
+      
+        <text x="56" y="190" fill="#eef6ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">CSS</text>
+        <rect x="190" y="177" width="540" height="12" rx="6" fill="#1b334d"/>
+        <rect x="190" y="177" width="27.98" height="12" rx="6" fill="#563d7c"/>
+        <text x="778" y="188" text-anchor="end" fill="#9bb2ca" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">5.2%</text>
+      
+        <text x="56" y="221" fill="#eef6ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">HTML</text>
+        <rect x="190" y="208" width="540" height="12" rx="6" fill="#1b334d"/>
+        <rect x="190" y="208" width="2.00" height="12" rx="6" fill="#e34c26"/>
+        <text x="778" y="219" text-anchor="end" fill="#9bb2ca" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">0.1%</text>
+      
+    <text x="802" y="321" text-anchor="end" fill="#9bb2ca" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">Updated 2026-12-04</text>
+  </svg>
