@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Open%20to-Full%20Stack%20Opportunities-0ea5e9?style=flat-square" alt="Open to opportunities" />
 </p>
 
-## Snake Eat Graph
+## Graph
 <div align="center">
   <picture>
     <source
